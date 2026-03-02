@@ -17,7 +17,7 @@
 
 ## About Me
 
-Website Specialist at a **SaaS company and Digital Marketing Agency** with 4+ years of hands-on WordPress development experience. I've built websites across the full spectrum, from custom front-end projects using Bootstrap, HTML, CSS, and JavaScript, to pixel-perfect Elementor builds from Figma design files. I'm also familiar with server infrastructure — deploying and managing sites on **AWS EC2/S3**, handling DNS through **Cloudflare**, and managing hosting environments via **WHM and cPanel**.
+Website Specialist at a **SaaS company and Digital Marketing Agency** with 4+ years of hands-on WordPress development experience. I've built websites across the full spectrum, from custom front-end projects using Bootstrap, HTML, CSS, and JavaScript, to pixel-perfect Elementor builds from Figma design files. I'm also familiar with server infrastructure, deploying and managing sites on **AWS EC2/S3**, handling DNS through **Cloudflare**, and managing hosting environments via **WHM and cPanel**.
 
 Recently I've integrated AI into my development workflow, using **Claude Code** to build AI-powered WordPress websites with a level of accuracy and speed that wasn't possible before. Every layout is measured. Every value is sourced from the design. No guessing, no approximations.
 
